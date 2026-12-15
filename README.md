@@ -141,16 +141,10 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ChoMinKyeong13&theme=nord&no-frame=true&no-bg=true&margin-w=6&column=7" width="95%">
-
-<br><br>
-
 <img src="https://github-readme-stats.vercel.app/api?username=ChoMinKyeong13&show_icons=true&include_all_commits=true&bg_color=0f2027&title_color=5fd4e8&text_color=e2e8f0&icon_color=5fd4e8&hide_border=true&border_radius=12" height="170">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChoMinKyeong13&layout=compact&langs_count=8&bg_color=0f2027&title_color=5fd4e8&text_color=e2e8f0&icon_color=5fd4e8&hide_border=true&border_radius=12" height="170">
 
 <img src="https://streak-stats.demolab.com?user=ChoMinKyeong13&background=0f2027&ring=5fd4e8&fire=f97316&currStreakLabel=5fd4e8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&stroke=203a43&hide_border=true&border_radius=12" width="70%">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ChoMinKyeong13&bg_color=0f2027&color=e2e8f0&line=5fd4e8&point=f97316&area=true&area_color=5fd4e8&hide_border=true&radius=12" width="100%">
 
 </div>
 
