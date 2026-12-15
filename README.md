@@ -152,6 +152,7 @@ flowchart LR
 
 | 프로젝트 | 설명 | 핵심 | 기술 | 형태 |
 |---|---|---|---|:---:|
+| [**WaferTrack-MES-AGV**](https://github.com/ChoMinKyeong13/WaferTrack-MES-AGV) | 웨이퍼 검사 라인 MES × 만재 팔레트 자동 반출 AGV (모블 최종 팀프) | **MES 서버 · DB · 관리 웹**(멱등 이벤트 저장, SPC, OEE), **AGV 배차**(ACK 재전송 · 재시작 복구) + **AGV 주행**(라인 센서 5개 표식 세기) ([팀 저장소](https://github.com/smlee11-hash/Moble-Final-Team-Project)) | C# ASP.NET Core · SQLite · MQTT · Python · Raspberry Pi | 팀 7인 |
 | [**AI-Vision-Sorting-Line**](https://github.com/ChoMinKyeong13/AI-Vision-Sorting-Line) | AI 비전 품질검사 · 자동 분류 라인 (모블 2차 팀프) | **불량분류 컨베이어** · 분류 가이드 서보 제어, 긴급정지 NC 입력, DHT11 온습도 경보 + MFC 환경 탭 ([팀 저장소](https://github.com/smlee11-hash/Moble-2nd-Team-Project)) | Arduino Mega · C++ · MFC | 팀 6인 |
 | [**SmartHouseControl**](https://github.com/ChoMinKyeong13/SmartHouseControl) | 날씨를 읽고 스스로 지붕을 닫는 스마트홈 모형 | MCU/PC 제어 계층 분리 · `millis()` 논블로킹 · 히스테리시스 · 시리얼 프레이밍 | Arduino · C# · Open-Meteo | 개인 |
 
@@ -195,7 +196,7 @@ flowchart LR
 | 기간 | 내용 |
 |---|---|
 | ~ 2027.02 (졸업 예정) | **공주대학교 미래자동차공학과** · 졸업논문: EV6 구동계 모델링 및 노면 예측 슬립 방지 토크 제어 |
-| 2026.06 ~ 2027.01 | **모블 · 융합_머신비전을 활용한 AI 기반 첨단제조 분야 제어SW 개발과정** · 1차 팀 프로젝트 DJing, 2차 팀 프로젝트 스마트 컨베이어 라인 |
+| 2026.06 ~ 2027.01 | **모블 · 융합_머신비전을 활용한 AI 기반 첨단제조 분야 제어SW 개발과정** · 1차 팀 프로젝트 DJing, 2차 팀 프로젝트 스마트 컨베이어 라인, 최종 팀 프로젝트 웨이퍼 검사 라인 MES · AGV |
 | 자격 | **정보처리기사** |
 
 <br>
